@@ -37,6 +37,7 @@ namespace turtle_cleaner_cpp
         double target_yaw_{0.0};
         double row_start_y_{0.0};
         bool sweeping_right_{true};
+        int count_;
     };
 
 } //namespace Turtle_Cleaner_CPP end
